@@ -6,5 +6,5 @@ It is very important that after you finish your class/project that you update th
 
 Thanks and get coding!
 
-#What is the Autonomous Car Project?
-Here is where information about the project will be.
+#What is the Autonomous Vehicle Project?
+This project's aim to have a simple and easy to use platform for all types of autonomous vehicles including land, air and sea projects. The hope is to be able to create a list of electronics that will work with our code. Making it easy for anyone to make an autonomous rc vehicle.
