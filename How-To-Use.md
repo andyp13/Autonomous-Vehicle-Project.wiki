@@ -55,3 +55,5 @@ If you would like to see the documentation on making tables, they are here:
 
 # Code Standardization
 I think it is important to have some standardization between our code. That way it is easier for us to find variables and the like without looking at the classes wiki or it's code while coding. So here are some simple things. Just because the code should currently follow these standards, we use raywenderlich.com's Swift Style Guide. This style guide can be found [here](https://github.com/raywenderlich/swift-style-guide).
+
+Also, When pushing code, or pulling to master,  all code gets built by Travis CI. That way we can know when code stopped working. The best way to know if your code works is to build it with PlatformIO and upload it with GitHub Desktop. 
