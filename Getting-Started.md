@@ -9,6 +9,8 @@ The Wiki is pretty simple to use, but here is a step by step guide.
 If you have questions about adding it to the sidebar or any other problems with the editor, just email Andy at andy@phillips101.com. 
 
 #Programmer
-You can use the Arduino side if you would like, but I use a program called PlatformIO in conjunction with GitHub Desktop. It is a free program that works very well with Git.
+You can use the Arduino side if you would like, but I use a program called PlatformIO in conjunction with GitHub Desktop. It is a free program that works very well with Git code. After you finish your class you can go straight into GitHub Desktop and push your new code.
+
+PlatformIO can be downloaded [here](http://platformio.org/get-started). I would also advise you to go through this [installation guide](http://docs.platformio.org/en/stable/ide/atom.html#installation)
 
 Thanks!
