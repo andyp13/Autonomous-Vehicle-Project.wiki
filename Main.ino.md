@@ -1,1 +1,3 @@
-The main.ino how to use page
+Example Wiki Page (I know it is not a class)
+
+#Main.ino
