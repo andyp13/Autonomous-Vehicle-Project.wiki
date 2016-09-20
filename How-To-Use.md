@@ -44,10 +44,10 @@ int blah(*int) -> explain
 ***Please just copy the table by editing this page***
 
 
-| Name         | Public       | Use               |                                           Brief Description |
-|:-------------|:------------:|:-----------------:|:------------------------------------------------------------|
-|test1         |Private       | blahMethod        |A simple variable to show how many blahs to return.          |
-|test2         |Public        | errorMethod       |A method that will always throw an error.                    |
+| Name         |Type  | Public       | Use               |                                           Brief Description |
+|:-------------|:----:|:------------:|:-----------------:|:------------------------------------------------------------|
+|test1         |Int   |Private       | blahMethod        |A simple variable to show how many blahs to return.          |
+|test2         |Bool  |Public        | errorMethod       |A method that will always throw an error.                    |
   
 If you would like to see the documentation on making tables, they are here:
 [Tables](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#tables)
