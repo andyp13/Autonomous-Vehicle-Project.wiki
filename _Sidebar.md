@@ -5,3 +5,4 @@
      * [config.h](config.h)
      * [inclusions.h](inclusions.h)
      * [Button.h](Button.h)
+     * [CompassController](CompassController)
