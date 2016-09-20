@@ -1,8 +1,8 @@
 Here is the layout that would be what I am shooting for:
 
 #TITLE HERE
-##Initalizing class info
-##All variables that need initializing (no need for a table on this one )
+##Initializing class info
+####All variables that need initializing (no need for a table on this one )
 * varOne: used for ____
 
 ##Any Special Enums/Structs
