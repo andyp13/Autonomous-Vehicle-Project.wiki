@@ -1,3 +1,4 @@
+#Wiki
 The Wiki is pretty simple to use, but here is a step by step guide. 
 * When you finish your class go to the wiki and hit new page at the top right.
 * You will be brought to a page where you will need to type a title and type in your description. 
@@ -6,5 +7,8 @@ The Wiki is pretty simple to use, but here is a step by step guide.
 * Then save the page. If you could then add it to the sidebar where it needs to be that would be great. 
 
 If you have questions about adding it to the sidebar or any other problems with the editor, just email Andy at andy@phillips101.com. 
+
+#Programmer
+You can use the Arduino side if you would like, but I use a program called PlatformIO in conjunction with GitHub Desktop. It is a free program that works very well with Git.
 
 Thanks!
