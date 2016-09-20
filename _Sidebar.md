@@ -6,4 +6,4 @@
      * [inclusions.h](inclusions.h)
      * [Button.h](Button.h)
      * [CompassController](CompassController)
-     # [SteeringController](SteeringController)
+     * [SteeringController](SteeringController)
