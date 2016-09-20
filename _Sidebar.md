@@ -8,5 +8,7 @@
      * [CompassController](CompassController)
      * [SteeringController](SteeringController)
      * [CommandController](CommandController)
+* Hardware
+     * [Traxxas Slash] (Traxxas-Slash)
 * Competitions
      * [AVC 2016](AVC-2016-debrief)
