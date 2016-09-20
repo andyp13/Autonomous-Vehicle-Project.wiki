@@ -1,0 +1,14 @@
+#AVC 2016
+The Sparkfun AVC competition is a challenge where you have to make it around one lap of the track in order to get points. But don't think it is easy! They litter this track with barrels, hoops and jumps! It was alright though. We were not expecting to get very far being our first year. Did not matter though! We learned a lot, had a bunch of fun, and now have a few ideas to more forward on for next year!
+#The Good
+1. We managed in less than 2 weeks to get a car from nothing to fully autonomous. Woo!
+2. The car managed to make pretty good 90 degree corners(with a little work, and luck).
+3. We got past the first corner on almost all of our practice runs
+
+#Needs Work
+1. There was an oblivious problem of not knowing how far we were actually going(especially when the battery was going out). So encoder should be first on our list.
+2. Compass was a bit finicky. It appears that 90 degrees heading wise changes non-linearly. So we need to debug that.
+3. Getting the accelerometer and Gyro working will help a lot in the future. So I think that should be next on the list as well.
+4. Some more tech(Just for the fun of it)
+
+With this stuff I have no doubt that we will be able to finish this next year!
