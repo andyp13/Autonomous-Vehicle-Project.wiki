@@ -1,4 +1,7 @@
 #Config.h
+
+This header file contains all of the available constants.
+
 ##Declarations
 |Name             |Description                                             |
 |:---------------:|:-------------------------------------------------------|
