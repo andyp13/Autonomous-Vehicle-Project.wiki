@@ -7,5 +7,6 @@
      * [Button.h](Button.h)
      * [CompassController](CompassController)
      * [SteeringController](SteeringController)
+     * [CommandController](CommandController)
 * Competitions
      * [AVC 2016](AVC-2016-debrief)
