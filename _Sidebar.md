@@ -8,6 +8,8 @@
      * [CompassController](CompassController)
      * [SteeringController](SteeringController)
      * [CommandController](CommandController)
+     * [ImuController](ImuController)
+     * [I2CDev & MPU6050 & MPU60X0](I2CDev)
 * Hardware
      * [Traxxas Slash] (Traxxas-Slash)
 * Competitions
