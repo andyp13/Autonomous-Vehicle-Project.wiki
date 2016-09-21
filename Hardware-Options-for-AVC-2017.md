@@ -9,6 +9,7 @@ We go similar to what we did this year. Go all out dead reckoning.
 * Very cheap
 ###The Bad
 * Not really autonomous
+* Lots and lots of calibrating once we get there
 
 
 ##Option 2
@@ -41,6 +42,6 @@ LiDar and  GPS
 * Truly Autonomous
 
 ###The Bad
-* Will need more power (SAM_32)
+* Will need more power (SAM_32) I would suggest Arduino MKR1000($35)
 * Difficult to code
-* Expensive (LiDar itself is $450)
+* Expensive (LiDar itself is $450, and some stuff to manage power)
