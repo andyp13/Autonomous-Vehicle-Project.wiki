@@ -44,4 +44,4 @@ LiDar and  GPS
 ###The Bad
 * Will need more power (SAM_32) I would suggest Arduino MKR1000($35)
 * Difficult to code
-* Expensive (LiDar itself is $450, and some stuff to manage power)
+* Expensive ([LiDar](https://www.seeedstudio.com/rplidar-a2-the-thinest-lidar-p-2687.html) itself is $450, and some stuff to manage power)
