@@ -14,7 +14,7 @@ You can use the Arduino side if you would like, but I use a program called Platf
 PlatformIO can be downloaded [here](http://platformio.org/get-started). I would also advise you to go through this [installation guide](http://docs.platformio.org/en/stable/ide/atom.html#installation)
 
 #Trello
-Trello is where we will keep track of everything that needs to be done with software.
+Trello is where we will keep track of everything that needs to be done with software or hardware. There are 2 boards for this.
 You can get to trello [here](https://trello.com/b/uiOo1wGH/avc-2017)
 
 Thanks!
