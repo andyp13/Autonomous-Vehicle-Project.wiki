@@ -3,10 +3,12 @@ The Class that manages steering. This Class will use a lot of other classes to g
 
 ##Methods
 ###headingChange
-Description: Takes a number and will change the heading based on the number. If the number is larger that what is straight then it will add to the heading. If it is smaller it will subtract.
-Inputs: 
-|Name|Type|Description|
-|:---:|:---:|:------|
+Description: Takes a number and will change the heading based on the number. If the number is larger that what is straight then it will add to the heading. If it is smaller it will subtract.  
+
+Inputs:  
+ 
+|Name           |Type |Description                                  |
+|:-------------:|:---:|:--------------------------------------------|
 |steeringCommand|`int`|Changes which which way to change the heading|
 
 Outputs: This code will change wantedHeading to the wanted new heading.
