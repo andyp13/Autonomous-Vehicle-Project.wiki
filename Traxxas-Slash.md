@@ -1,1 +1,6 @@
-*** I will let Angus make this one. (He made the top)
+#Traxxas Slash 
+##Current Hardware
+* NanoWii (Arduino Leonardo)
+* MKR1000 (WiFi Stuff)
+* 
+* Traxxas Slash
