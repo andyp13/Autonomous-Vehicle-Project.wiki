@@ -11,7 +11,7 @@
      * [ImuController](ImuController)
      * [I2CDev & MPU6050 & MPU60X0](I2CDev)
 * Hardware
-     * [Traxxas Slash] (Traxxas-Slash)
+     * [Traxxas Slash(Dead Reckoning)] (Traxxas-Slash)
      * [Hardware Options for AVC 2017](Hardware-Options-for-AVC-2017)
 * Competitions
      * [AVC 2016](AVC-2016-debrief)
