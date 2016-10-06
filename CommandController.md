@@ -1,2 +1,6 @@
 #CommandController
-Will add later this week.
+Description: The main controller for managing the commands that are sent to it.
+
+##Methods
+###Loop
+Description: The loop that manages the timing between each command.
