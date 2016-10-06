@@ -4,11 +4,11 @@ Description: The main controller for managing the commands that are sent to it.
 ##Methods
 ###Init
 Inputs:     
-|Name         |Type    |     Description                                |    
-|:-----------:|:------:|:-----------------------------------------------|     
-|commands     |`long*` |An array of commands                            |      
-|throttle_zero| `int`  |The number that is neutral on the ESC           |      
-|steering_zero| `int`  |The number that allows the car to drive straight|       
+| Name          | Type     | Description                                     |    
+|:-------------:|:--------:|:------------------------------------------------|     
+|commands       | `long*`  |An array of commands                             |      
+|throttle_zero  |  `int`   |The number that is neutral on the ESC            |      
+|steering_zero  |  `int`   |The number that allows the car to drive straight |       
 ###Loop
 Description: The loop that manages the timing between each command.    
 Inputs: No inputs    
