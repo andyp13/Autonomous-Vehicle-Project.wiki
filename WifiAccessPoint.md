@@ -10,6 +10,12 @@ Description: The method that would get ajax data, when that is ready.
 ###UpdateInformation
 Description: The method that updates all of the variables for the class.
 Inputs:    
-|Name|Type|Description|
-|----|----|-----------|
-|h|y|y|
+|Name             | Type        | Description                                                  |
+|:---------------:|:-----------:|:-------------------------------------------------------------|
+|throttles        |  `int`      |The current throttle position to be updated                   |
+|steerings        |  `int`      |The current steering angle to be updated                      |
+|currentHeadings  |  `double`   |The current heading to be updated                             |
+|wantedHeadings   |  `double`   |The wanted heading to be updated                              |
+|isRunning        |  `bool`     |Shows whether or not CommandController is running             |
+##Variables
+Coming soon
