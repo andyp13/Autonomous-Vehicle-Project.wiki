@@ -1,7 +1,7 @@
 #Hardware for AVC 2017
 So, we have a few options here. All options have a IMU(A set of three sensors: Compass, Gyroscope, and Accelerometer) in order to measure movement speed, an encoder (a device to measure RPM of motor and in a RC car that can be directly related to MPH). 
 
-##Option 1
+##Option 1  ***We are going to start here***
 We go similar to what we did this year. Go all out dead reckoning.
 ###The Good
 * The winner capped to use this method
