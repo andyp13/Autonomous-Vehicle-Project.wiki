@@ -1,4 +1,4 @@
-#WifiAccessPoint  *Depreciated*
+#WifiAccessPoint  *Deprecated*
 Description: A class that manages the wifi system and the HTML page.
 ##Methods
 ###Setup
