@@ -14,7 +14,7 @@
      * [I2CDev & MPU6050 & MPU60X0](I2CDev)
 * [Deprecated Classes](Deprecated-Classes)
 * Hardware
-     * [Traxxas Slash(Dead Reckoning)] (Traxxas-Slash)
      * [Hardware Options for AVC 2017](Hardware-Options-for-AVC-2017)
+     * [Traxxas Slash(Dead Reckoning)] (Traxxas-Slash)
 * Competitions
      * [AVC 2016](AVC-2016-debrief)
