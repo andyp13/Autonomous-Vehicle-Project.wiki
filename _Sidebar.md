@@ -10,7 +10,6 @@
      * [CommandController](CommandController)
      * [ImuController](ImuController)
      * [I2CSend](I2CSend)
-     * [WifiAccessPoint](WifiAccessPoint)
      * [I2CDev & MPU6050 & MPU60X0](I2CDev)
 * [Deprecated Classes](Deprecated-Classes)
 * Hardware
