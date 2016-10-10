@@ -12,6 +12,7 @@
      * [I2CSend](I2CSend)
      * [WifiAccessPoint](WifiAccessPoint)
      * [I2CDev & MPU6050 & MPU60X0](I2CDev)
+* [Deprecated Classes](Deprecated-Classes)
 * Hardware
      * [Traxxas Slash(Dead Reckoning)] (Traxxas-Slash)
      * [Hardware Options for AVC 2017](Hardware-Options-for-AVC-2017)
